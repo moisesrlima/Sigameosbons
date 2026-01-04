@@ -1,0 +1,7 @@
+{
+  "name": "Siga-me os Bons",
+  "description": "Aplicativo de localização e encontro inspirado no Chapolin Colorado. Compartilhe sua posição e encontre seus amigos com a astúcia do Polegar Vermelho.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
